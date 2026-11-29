@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17000e">
+  <title>For Houda ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pink-background" aria-hidden="true">
+    <div class="pink-glow glow-one"></div>
+    <div class="pink-glow glow-two"></div>
+    <div class="pink-glow glow-three"></div>
+    <div id="ambient-hearts"></div>
+  </div>
+
+  <header class="brand" aria-label="A surprise for Houda">
+    <span class="brand-heart">♡</span>
+    <span>JUST FOR HOUDA</span>
+    <span class="brand-heart">♡</span>
+  </header>
+
+  <main class="stage" id="stage" tabindex="0" aria-label="Interactive birthday scene. Drag the heart to rotate it. Click anywhere for a little Houda surprise. Press R to reset.">
+    <div class="stage-vignette" aria-hidden="true"></div>
+
+    <section class="intro" id="intro">
+      <div class="intro-kicker">A LITTLE UNIVERSE MADE FOR YOU</div>
+      <div class="intro-bunnies" aria-hidden="true">🐰　💗　🐰</div>
+      <h1>This surprise is for you, Houda</h1>
+      <p>Ready to see something made with love?</p>
+      <button class="start-button" id="start-button" type="button">
+        Open your surprise <span aria-hidden="true">♥</span>
+      </button>
+      <div class="intro-sparkle" aria-hidden="true">✦　·　✧　·　✦</div>
+    </section>
+
+    <section class="celebration" id="celebration" aria-label="Birthday surprise for Houda" hidden>
+      <div class="rotatable-scene" id="rotatable-scene">
+        <div class="starfield" id="starfield" aria-hidden="true"></div>
+        <div class="red-nebula" aria-hidden="true"></div>
+
+        <div class="top-title">HAPPY BIRTHDAY, HOUDA!</div>
+        <div class="small-subtitle">YOU MAKE THE WORLD A LITTLE MORE BEAUTIFUL</div>
+
+        <div class="heart-universe" id="heart-universe" role="img"
+             aria-label="Glowing 3D heart surrounded by rotating orbits">
+          <div class="heart-world" id="heart-world">
+            <div class="orbit orbit-a"><i></i></div>
+            <div class="orbit orbit-b"><i></i></div>
+            <div class="orbit orbit-c"><i></i></div>
+            <div class="heart-aura"></div>
+            <div class="heart-depth">
+              <div class="heart-turn">
+                <svg class="heart-svg" viewBox="0 0 240 220" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="heartFront" x1="15%" y1="5%" x2="85%" y2="100%">
+                      <stop offset="0" stop-color="#ffbdcb"/>
+                      <stop offset=".2" stop-color="#ff5977"/>
+                      <stop offset=".48" stop-color="#f20b38"/>
+                      <stop offset=".76" stop-color="#a60027"/>
+                      <stop offset="1" stop-color="#510013"/>
+                    </linearGradient>
+                    <linearGradient id="heartSide" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#b8002c"/>
+                      <stop offset="1" stop-color="#37000d"/>
+                    </linearGradient>
+                    <linearGradient id="heartShine" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+                      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+                    </linearGradient>
+                    <radialGradient id="heartHotspot" cx="35%" cy="22%" r="75%">
+                      <stop offset="0" stop-color="#fff" stop-opacity=".25"/>
+                      <stop offset=".55" stop-color="#ffb1c1" stop-opacity=".06"/>
+                      <stop offset="1" stop-color="#30000b" stop-opacity=".28"/>
+                    </radialGradient>
+                  </defs>
+                  <path d="M120 205 C104 190 20 130 20 72 C20 36 45 13 78 13 C99 13 113 26 120 45 C127 26 141 13 162 13 C195 13 220 36 220 72 C220 130 136 190 120 205Z"
+                        transform="translate(0 15)" fill="#35000c" stroke="#260008" stroke-width="3"/>
+                  <path d="M120 205 C104 190 20 130 20 72 C20 36 45 13 78 13 C99 13 113 26 120 45 C127 26 141 13 162 13 C195 13 220 36 220 72 C220 130 136 190 120 205Z"
+                        transform="translate(0 11)" fill="#650017"/>
+                  <path d="M120 205 C104 190 20 130 20 72 C20 36 45 13 78 13 C99 13 113 26 120 45 C127 26 141 13 162 13 C195 13 220 36 220 72 C220 130 136 190 120 205Z"
+                        transform="translate(0 7)" fill="url(#heartSide)" stroke="#ff385d" stroke-opacity=".5" stroke-width="2"/>
+                  <path d="M120 205 C104 190 20 130 20 72 C20 36 45 13 78 13 C99 13 113 26 120 45 C127 26 141 13 162 13 C195 13 220 36 220 72 C220 130 136 190 120 205Z"
+                        fill="url(#heartFront)" stroke="#ff7890" stroke-width="2.5"/>
+                  <path d="M120 205 C104 190 20 130 20 72 C20 36 45 13 78 13 C99 13 113 26 120 45 C127 26 141 13 162 13 C195 13 220 36 220 72 C220 130 136 190 120 205Z"
+                        fill="url(#heartHotspot)"/>
+                  <path d="M48 61 C54 34 76 23 94 31 C104 35 110 43 113 52"
+                        fill="none" stroke="url(#heartShine)" stroke-width="9" stroke-linecap="round" opacity=".8"/>
+                  <path d="M35 86 C37 112 58 137 78 153" fill="none"
+                        stroke="#ffd5df" stroke-opacity=".28" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="heart-caption" aria-hidden="true">HOUDA <span>♥</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-words" id="floating-words" aria-hidden="true"></div>
+        <div class="floating-stickers" id="floating-stickers" aria-hidden="true"></div>
+        <div class="click-marks" id="click-marks" aria-hidden="true"></div>
+        <div class="click-hearts" id="click-hearts" aria-hidden="true"></div>
+        <div class="bottom-dedication">MADE WITH ALL MY HEART <span>♥</span> FOR HOUDA</div>
+      <div class="audio-indicator" id="audio-indicator" aria-live="polite" hidden>♫ MUSIC PLAYING</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">Drag the heart to turn it · Click anywhere to see a little Houda surprise <span>♥</span> · Press R to reset</footer>
+  <!-- Put your chosen song beside this file and name it music.mp3. -->
+  <audio id="bg-music" src="./music.mp3" autoplay loop preload="auto" playsinline></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
